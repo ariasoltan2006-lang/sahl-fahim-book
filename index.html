@@ -1,0 +1,421 @@
+
+<!DOCTYPE html>
+<html lang="ps" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>سهل فهیم | کتاب شعر</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #29251f;
+  color: #29251f;
+  font-family: "Noto Naskh Arabic", "Amiri", serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 18px 10px;
+}
+
+.book {
+  width: min(100%, 650px);
+  min-height: 76vh;
+  background: #f8f0dc;
+  border: 5px double #b18a42;
+  outline: 1px solid #e0c78e;
+  outline-offset: 5px;
+  padding: 12px;
+  box-shadow: 0 15px 45px #0008;
+  position: relative;
+}
+
+.page {
+  display: none;
+  min-height: calc(76vh - 44px);
+  border: 1px solid #c4a66a;
+  padding: 28px 20px 50px;
+  position: relative;
+  text-align: center;
+  animation: appear .35s ease;
+}
+
+.page.active {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+@keyframes appear {
+  from { opacity: .3; transform: rotateY(8deg); }
+  to { opacity: 1; transform: rotateY(0); }
+}
+
+.welcome h1 {
+  color: #a52a24;
+  font-size: clamp(38px, 9vw, 65px);
+  margin: 0 0 20px;
+}
+
+.welcome p {
+  font-size: 22px;
+  line-height: 2;
+  margin: 5px;
+}
+
+.poem-title {
+  color: #9b772f;
+  font-size: 25px;
+  margin: 0 0 18px;
+}
+
+.poem {
+  width: 100%;
+  white-space: pre-line;
+  text-align: center;
+  font-size: clamp(18px, 4.5vw, 23px);
+  line-height: 2.05;
+  overflow-wrap: anywhere;
+  user-select: text;
+  -webkit-user-select: text;
+}
+
+.footer {
+  position: absolute;
+  bottom: 12px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  color: #8c7549;
+  direction: ltr;
+}
+
+.controls {
+  width: min(100%, 650px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 22px;
+  flex-wrap: wrap;
+}
+
+button, select {
+  border: 1px solid #c5a35e;
+  background: #f8f0dc;
+  color: #342b1d;
+  padding: 11px 16px;
+  border-radius: 7px;
+  font-size: 15px;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+button:active {
+  transform: scale(.96);
+}
+
+button:hover, select:hover {
+  background: #eadbb8;
+}
+
+.page-number {
+  color: #f8f0dc;
+  font-size: 14px;
+  direction: rtl;
+}
+
+.tools {
+  width: min(100%, 650px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-top: 13px;
+  flex-wrap: wrap;
+}
+
+.tools label {
+  color: #f8f0dc;
+  font-size: 14px;
+}
+
+@media(max-width:420px) {
+  .book {
+    min-height: 78vh;
+  }
+  .page {
+    min-height: calc(78vh - 44px);
+    padding: 22px 12px 48px;
+  }
+  button, select {
+    padding: 9px 12px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="book" id="book">
+
+  <!-- صفحه اول: خوش‌آمدگویی -->
+  <section class="page active welcome">
+    <h1>سهل فهیم</h1>
+    <p>د شعرونو ښکلی کتاب</p>
+    <p>د مینې، احساس او ژوند خبرې</p>
+    <p style="margin-top:25px;font-size:18px">
+      ښه راغلاست
+    </p>
+    <div class="footer">Coded by Arya Sultani</div>
+  </section>
+
+  <!-- صفحه دوم: شعر اول -->
+  <section class="page">
+    <div class="poem">
+لکه د تږي شي چې تنده په اوبو ماتېږي
+زما د مـیــنې تنــده تاته په کتو ماتېږي
+زما یاري لا پاته ځکه له دې ځینو سره
+که یې پر نیمه لاره پرېږدمه پښتو ماتېږي
+ستا په راتګ مې د زڔه شور لکه د توندو اوبو
+خو یقین وکړه چې زڔګی مې ستا په تلو ماتېږي
+الله دې نکڔي که خدای مکڔه بیا دښمن پیداسو
+نوي به یو پر میدان نه وي په زڔو ماتېږي
+د رحمت میاشت وه یوه لویه ګټه دا وه پکښې
+چې به کوم ښکلي راته ویل روژه پر څو ماتېږې
+سهیله چا چې راته تل پرې قسمونه خوڔل
+اوس چی اکثره وعدې سر خوري له هغو ماتېږي
+    </div>
+    <div class="footer">Coded by Arya Sultani</div>
+  </section>
+
+  <!-- صفحه سوم: شعر دوم -->
+  <section class="page">
+    <div class="poem">
+څیښلی مې دی ستا د مینې جام بلا دې واخلم
+له تاسره مې ګرځي خیال او پام بلادې واخلم
+چې ستا د یوسفي حسن کاته مې نصیب سوي
+لــه هـغـې ورځــې یـمـه نا آرام بلادې واخلم
+په خپلو کې د قدر لټون مکړه لیونیه
+یوسف علیه السلام یې کړو لیلام بلا دې واخلم
+دا ځینې که زمونږ په ځای وای مونږ د دوی په ځای وای
+و مونږ ته به یې نه کوو سلام بلا دې واخلم
+د ژوند په ازموینو کې همیش اول نمبر یم
+خو مینه کې یې پاته سوم ناکام بلا دې واخلم
+چې کم چیرته رانسمه د هې دنیا مخلوق ته
+ما کړی دی د حورې احترام بلا دې واخلم
+تعویذ غوندې مې غاړه کې ځنځیر ته اچولی
+سر اسم سهیل ملا ستا د خوږ نام بلا دې واخلم
+    </div>
+    <div class="footer">Coded by Arya Sultani</div>
+  </section>
+
+  <!-- صفحه چهارم: شعر سوم -->
+  <section class="page">
+    <div class="poem">
+څه د ژوند مشکلات څه راکړی تا درد
+خو بس هره ورځ تېر سوی دی پر ما درد
+ستا هجران په 20کلنه ځوانۍ مات کړم
+په ځوانۍ يې را ته پېښ کړلو د ملا درد
+زَما درد لره بل داسې علاج نسته
+کموي مې همیشه د مور دعا درد
+زه یې نسمه زغملای خدای دې نکړي
+چې پر تا راځي پر مادي راسي ها درد
+زه د هر درد تجربه لرمه خلکو
+د عشق درد له هر درده دی بالا درد
+څه د ورور څه د وراره څه مې د یار سو
+مـکـمــل و نیولم ز سهیل مُلا درد
+    </div>
+    <div class="footer">Coded by Arya Sultani</div>
+  </section>
+
+  <!-- صفحه پنجم: غزل او خیال -->
+  <section class="page">
+    <h2 class="poem-title">غزل اوخیال</h2>
+    <div class="poem">
+خوب کـې مــې و لیــدو جانان د شپې یوه بجه وه
+په اوښکو لوند مې سـو ګریوان د شپې یوه بجه وه
+متل دی قدر زر زرګر داند هرکس نداند
+تا پسې و مې کړو ارمان د شپې یوه بجه وه
+ته به ویده وې زما له خولې دغه جملې وتلې
+له تانه جار له تا قربان د شپې یوه بجه وه
+له ځانه ورک ومه یادونو د اشنا وړی وم
+چې سوم پیدا وسو اعلان د شپې یوه بجه وه
+دیدن له ورځې څه ستونځمن ؤ ماخستن یو ځای سو
+کله چې یار سولو روان د شپې یوه بجه
+د یاد ږلۍ دې اورېده زما د زړه پر خونه
+چې دې د یاد پیل سو باران د شپې یوه بجه وه
+زمونږ سهیل ملا دې مینې دیوانه کړو آخر
+ده د سهار کؤو آذان د شپې یوه بجه
+    </div>
+    <div class="footer">Coded by Arya Sultani</div>
+  </section>
+
+  <!-- صفحه ششم: شعر پنجم -->
+  <section class="page">
+    <div class="poem">
+د غـني خـــان ؤ پـه مـلا باندې کار
+زمـا پـــه میــنه او لیـــلا باندې کار
+ز ټـول د ده یــم زما مال د ده دی
+ځــکــه زه نــلـرم بابا بـانـدې کار
+پر ځان چې کار وسي تر ټولو ښه ده
+مناسب نه دی په هر چا باندې کار
+له نه سجدې شیطان ته جوړ سو مطلب
+زمــونږ په آدم او په حواء باندې کار
+د هر چا بد چې وایئ و یې وایئ
+خو خلکو مه لرئ اشنا باندې کار
+سهیله څوک چې خپل آبرو نه ساتي
+مــه لـره داســـــې بې حیا باندې کار
+    </div>
+    <div class="footer">Coded by Arya Sultani</div>
+  </section>
+
+  <!-- صفحه هفتم: شعر ششم -->
+  <section class="page">
+    <div class="poem">
+تـش پـه خـبرو باندې نکیږي سم کار غواړي
+تر خپل مطلبه رسېدل زحمت او زیار غواړي
+ز دا منم چې عجله د شیطان کار دی خو هو
+د خیر کار بیا درنه بېړه او تلوار غواړي
+د کونډې مور په زخم مالګې دوړوي خالقه
+ماشوم په نیمه شپه له مور نه شهید پلار غواړي
+ز‌‌َما قسمت د ژمي شپې باندې میلمه سو خدایه
+شبخونې سترګې درد خوړلی دی سهار غواړي
+مشره تر تا فوق العاده درځي مالداره خلک
+د شهید ورور او قریب ولې انتظار غواړي
+د زړه پرهر باندې ګنډي له خپل خامک یې ور کړه
+سهیل مُلا له تانه ستنه غواړي تار غواړي
+    </div>
+    <div class="footer">Coded by Arya Sultani</div>
+  </section>
+
+</div>
+
+<div class="controls">
+  <button onclick="previousPage()">قبلی</button>
+  <span class="page-number" id="pageNumber">صفحه ۱ از ۷</span>
+  <button onclick="nextPage()">بعدی</button>
+</div>
+
+<div class="tools">
+  <label for="fontChoice">انتخاب فونت:</label>
+  <select id="fontChoice" onchange="changeFont(this.value)">
+    <option value='"Noto Naskh Arabic", serif'>نسخ</option>
+    <option value='"Amiri", serif'>امیری</option>
+    <option value='"Scheherazade New", serif'>نسخ سنتی</option>
+    <option value='"Tahoma", sans-serif'>ساده</option>
+  </select>
+</div>
+
+<script>
+let currentPage = 0;
+
+const pages = document.querySelectorAll(".page");
+const pageNumber = document.getElementById("pageNumber");
+
+function showPage(index) {
+  if (index < 0 || index >= pages.length) return;
+
+  pages[currentPage].classList.remove("active");
+  currentPage = index;
+  pages[currentPage].classList.add("active");
+
+  pageNumber.textContent =
+    "صفحه " + (currentPage + 1) + " از " + pages.length;
+
+  playPageSound();
+}
+
+function nextPage() {
+  if (currentPage < pages.length - 1) {
+    showPage(currentPage + 1);
+  }
+}
+
+function previousPage() {
+  if (currentPage > 0) {
+    showPage(currentPage - 1);
+  }
+}
+
+function changeFont(font) {
+  document.querySelectorAll(".poem, .welcome").forEach(element => {
+    element.style.fontFamily = font;
+  });
+}
+
+// صدای کوتاه ورق خوردن صفحه
+function playPageSound() {
+  try {
+    const AudioContext =
+      window.AudioContext || window.webkitAudioContext;
+    if (!AudioContext) return;
+
+    const ctx = new AudioContext();
+    const duration = 0.12;
+    const buffer = ctx.createBuffer(
+      1,
+      ctx.sampleRate * duration,
+      ctx.sampleRate
+    );
+
+    const data = buffer.getChannelData(0);
+    for (let i = 0; i < data.length; i++) {
+      data[i] = (Math.random() * 2 - 1) *
+        (1 - i / data.length);
+    }
+
+    const source = ctx.createBufferSource();
+    const gain = ctx.createGain();
+
+    source.buffer = buffer;
+    gain.gain.value = 0.12;
+
+    source.connect(gain);
+    gain.connect(ctx.destination);
+    source.start();
+
+    setTimeout(() => ctx.close(), 250);
+  } catch (e) {
+    // اگر صدا در مرورگر پشتیبانی نشود، ورق زدن همچنان کار می‌کند.
+  }
+}
+
+// ورق زدن با کشیدن انگشت روی موبایل
+let touchStartX = 0;
+
+document.getElementById("book").addEventListener("touchstart", event => {
+  touchStartX = event.changedTouches[0].screenX;
+}, { passive: true });
+
+document.getElementById("book").addEventListener("touchend", event => {
+  const touchEndX = event.changedTouches[0].screenX;
+  const difference = touchEndX - touchStartX;
+
+  if (Math.abs(difference) > 55) {
+    if (difference < 0) {
+      nextPage();
+    } else {
+      previousPage();
+    }
+  }
+}, { passive: true });
+
+// حرکت با کلیدهای صفحه‌کلید
+document.addEventListener("keydown", event => {
+  if (event.key === "ArrowLeft") nextPage();
+  if (event.key === "ArrowRight") previousPage();
+});
+</script>
+
+</body>
+</html>
